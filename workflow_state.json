@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "voice_receptionist_agent": {
+      "agent_id": "69a505891a2be4c2656037f3",
+      "name": "Voice Receptionist Agent",
+      "type": "voice",
+      "voice_config": {"model": "gpt-4o-mini-realtime", "voice": "alloy"}
+    }
+  }
+}

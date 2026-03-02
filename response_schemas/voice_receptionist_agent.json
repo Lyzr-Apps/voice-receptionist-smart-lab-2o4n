@@ -1,0 +1,22 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "69a505891a2be4c2656037f3",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "response_schema": {
+    "caller_name": "string",
+    "phone": "string",
+    "email": "string",
+    "project_type": "string",
+    "project_scope": "string",
+    "timeline": "string",
+    "budget_range": "string",
+    "referral_source": "string",
+    "appointment_booked": "boolean",
+    "appointment_date": "string",
+    "appointment_time": "string",
+    "call_summary": "string",
+    "call_outcome": "string"
+  }
+}

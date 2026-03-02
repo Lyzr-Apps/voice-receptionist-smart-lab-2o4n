@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "69a505891a2be4c2656037f3",
+  "description": "Handles inbound calls for the painting business. Greets callers warmly, collects contact info (name, phone, email), project details (interior/exterior, room count, square footage, surface type), timeline, budget range, and referral source. Books estimate appointments on Google Calendar. Answers FAQs about services, areas served, and general pricing ranges.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
